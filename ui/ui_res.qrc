@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>logo/保存.jpg</file>
+    <file>logo/退出.jpg</file>
+    <file>logo/camera.png</file>
+    <file>logo/123.jpg</file>
+    <file>logo/folder.png</file>
+    <file>logo/img.png</file>
+    <file>logo/video.png</file>
+    <file>logo/开始.png</file>
+    <file>logo/保存.jpg</file>
+    <file>logo/目标检测.png</file>
+    <file>logo/停止.png</file>
+  </qresource>
+</RCC>

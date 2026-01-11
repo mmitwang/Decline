@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+env/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+install.log
+
+# Datasets (large files)
+datasets/
+
+# Model weights
+runs/
+*.pt
+*.onnx
+
+# Temporary files
+*.tmp
+*.temp
+
+# Installation files
+*.exe
+*.msi
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CometML runs
+.cometml-runs/
